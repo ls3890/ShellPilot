@@ -1,0 +1,13 @@
+[project]
+name = "my-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "g4f>=7.5.5",
+    "google-genai>=2.6.0",
+    "gradio>=6.14.0",
+    "openai>=2.38.0",
+    "python-dotenv>=1.2.2",
+]
